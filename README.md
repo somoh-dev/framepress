@@ -9,7 +9,7 @@ Video files are large, but most of what they contain is repetition: one frame lo
 ## Usage
 
 ```sh
-git clone https://github.com/sdi-token/framepress.git
+git clone https://github.com/somoh-dev/framepress.git
 cd framepress
 pip install -e ".[plot]"
 
