@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+.DS_Store
+*.fpv
+*.avi
+*.mkv
+*.mp4
